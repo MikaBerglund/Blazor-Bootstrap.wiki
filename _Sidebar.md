@@ -8,3 +8,6 @@ Contents
     - [Blockquote](Blockquote)
     - [Breadcrumb](Breadcrumb)
     - [Button](Button)
+    - [Card](Card)
+    - [Carousel](Carousel)
+    - [Heading](Heading)
