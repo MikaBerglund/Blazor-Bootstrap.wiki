@@ -1,4 +1,7 @@
 Contents
 ========
 
-[Home](Home)
+- [Home](Home)
+- Components
+    - [Alert](/Alert)
+    - [Badge](/Badge)
