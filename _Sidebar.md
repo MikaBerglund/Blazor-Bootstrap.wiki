@@ -3,5 +3,5 @@ Contents
 
 - [Home](Home)
 - Components
-    - [Alert](./Alert)
-    - [Badge](./Badge)
+    - [Alert](Alert)
+    - [Badge](Badge)
