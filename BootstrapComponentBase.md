@@ -8,7 +8,7 @@ Inheritance: [ComponentBase](https://docs.microsoft.com/en-gb/dotnet/api/microso
 
 Parameters
 ----------
-The `BootstrapComponentBase` class exposes the following public parameter properties.
+This class exposes the following public parameter properties.
 
 |Name|Type|Description|
 |----|----|-----------|
@@ -30,4 +30,11 @@ The `BootstrapComponentBase` class exposes the following public parameter proper
 |PaddingLeft|[Spacing?](Spacing)|The left padding of the component.|
 |PaddingX|[Spacing?](Spacing)|The left and right padding of the component.|
 |PaddingY|[Spacing?](Spacing)|The top and bottom padding of the component.|
+
+Template Parameters
+-------------------
+This class exposes the following template parameters.
+
+|Name|Type|Description|
+|----|----|-----------|
 |ChildContent|[RenderFragment](https://docs.microsoft.com/en-gb/dotnet/api/microsoft.aspnetcore.components.renderfragment)|Enables child content for the component.|

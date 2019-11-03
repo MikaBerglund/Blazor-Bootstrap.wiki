@@ -16,3 +16,43 @@ The `Alert` component exposes the following public parameters.
 |FadeOnDismiss|bool|Specifies whether to fade the alert when dismissed. Has no affect on alerts that are not dismissible.|
 
 
+Examples
+-------
+
+A very simple way of using the `Alert` component.
+
+``` HTML
+@using BlazorBootstrap.Components
+
+<Alert Color="NamedColor.Success" IsDismissible="true", FadeOnDismiss="true">
+    This is a simple alert that displays a success message, which can be dismissed.
+</Alert>
+```
+
+The below sample produces the same output, but explicitly uses the `<ChildContent>` template parameter to specify the child content of the Alert.
+
+``` HTML
+<Alert Color="NamedColor.Success" IsDismissible="true", FadeOnDismiss="true">
+    <ChildContent>
+        This is a simple alert that displays a success message, which can be dismissed.
+    </ChildContent>
+</Alert>
+```
+
+
+This is a more advanced example of how to use headings and links with the `Alert` component. This sample also uses the [`AlertLink`](AlertLink) component.
+
+``` HTML
+<Alert Color="NamedColor.Info">
+    <AlertHeading>Please Note!</AlertHeading>
+    <ChildContent>
+        This is the body of the alert with a few links.
+        <ul>
+            <li><AlertLink href="https://github.com/MikaBerglund/Blazor-Bootstrap" target="_blank">Blazor Bootstrap</AlertLink></li>
+            <li><AlertLink href="https://github.com/MikaBerglund/Blazor-Bootstrap/wiki" target="_blank">Blazor Bootstrap Wiki</AlertLink></li>
+        </ul>
+    </ChildContent>
+</Alert>
+```
+
+> Please note! If you use one of the template parameters, such as the `<AlertHeading>` in the sample above, then you must also explicitly use the `<ChildContent>` parameter to add the contents for the alert.
