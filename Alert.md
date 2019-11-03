@@ -18,28 +18,54 @@ The `Alert` component exposes the following public parameters.
 
 Examples
 -------
+Below are a few examples of how to use the `Alert` component.
 
+### Basic Usage
 A very simple way of using the `Alert` component.
 
 ``` HTML
 @using BlazorBootstrap.Components
 
-<Alert Color="NamedColor.Success" IsDismissible="true", FadeOnDismiss="true">
-    This is a simple alert that displays a success message, which can be dismissed.
+<Alert Color="NamedColor.Success">
+    This is a simple alert that displays a success message.
 </Alert>
 ```
 
-The below sample produces the same output, but explicitly uses the `<ChildContent>` template parameter to specify the child content of the Alert.
+The below sample produces the same output, but explicitly uses the `<ChildContent>` template parameter to specify the child content of the `Alert`.
 
 ``` HTML
-<Alert Color="NamedColor.Success" IsDismissible="true", FadeOnDismiss="true">
+<Alert Color="NamedColor.Success">
     <ChildContent>
-        This is a simple alert that displays a success message, which can be dismissed.
+        This is a simple alert that displays a success message.
     </ChildContent>
 </Alert>
 ```
 
 
+### Dismissible Alerts
+Just with one property you can set the Alert component to be dismissible, and control the behaviour with another property.
+
+``` HTML
+<Alert Color="NamedColor.Success" IsDismissible="true" FadeOnDismiss="true">
+    This is a simple alert that displays a success message.
+</Alert>
+```
+
+
+### Custom Dismissal
+An alert can also be dismissed from custom code, like from the click of a button. This requires that you capture the reference to the `Alert` component you want to dismiss, and use that reference to call the `DismissAsync()` method on the `Alert`.
+
+``` HTML
+@code { private Alert myAlert; }
+<Alert Color="NamedColor.Success" IsDismissible="true" FadeOnDismiss="true" @ref="myAlert">
+    This is a simple alert that displays a success message.
+</Alert>
+
+<Button OnClick="async () => await myAlert.DismissAsync()">Dismiss</Button>
+```
+
+
+### Headings and Links
 This is a more advanced example of how to use headings and links with the `Alert` component. This sample also uses the [`AlertLink`](AlertLink) component.
 
 ``` HTML
