@@ -19,9 +19,9 @@ The `Alert` component exposes the following public parameters.
 Methods
 -------
 
-|||
+|Method|Description|
 |---|---|
-|`public async Task DismissAsync()`|Dismisses the `Alert` component. Requires that the `IsDismissible` property is set to `true`. If not, the method will throw an `InvalidOperationException` exception.|
+|`DismissAsync()`|Dismisses the `Alert` component. Requires that the `IsDismissible` property is set to `true`. If not, the method will throw an `InvalidOperationException` exception.|
 
 
 Examples
