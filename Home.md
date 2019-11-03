@@ -17,7 +17,7 @@ Download the code or clone the [**Blazor Bootstrap** repository](https://github.
 
 
 ### Configure Bootstrap
-First you need to configure Boostrap for your application. This means that you need to add references to the Bootstrap `CSS` and `JavaScript` resources to your application. In Blazor, you do this in the `_host.cshtml` file, which you find in the `Pages` folder in your Blazor application.
+First you need to configure Boostrap for your application. This means that you need to add references to the Bootstrap `CSS` and `JavaScript` resources to your application. In Blazor, you do this in the `_host.cshtml` file, which you find in the `Pages` folder in your Blazor application. This is demonstrated in the [ServerAppDemo](https://github.com/MikaBerglund/Blazor-Bootstrap/blob/master/ServerAppDemo/Pages/_Host.cshtml) application, which is part of the **Blazor Bootstrap** repository.
 
 In the `<head>` section of your HTML document, add the following CSS reference.
 
