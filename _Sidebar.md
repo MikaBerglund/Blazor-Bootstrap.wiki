@@ -4,6 +4,7 @@ Contents
 - [Home](Home)
 - Components
     - [Alert](Alert)
+    - [AlertLink](AlertLink)
     - [Badge](Badge)
     - [Blockquote](Blockquote)
     - [Breadcrumb](Breadcrumb)
@@ -11,3 +12,4 @@ Contents
     - [Card](Card)
     - [Carousel](Carousel)
     - [Heading](Heading)
+    - [Link](Link)
