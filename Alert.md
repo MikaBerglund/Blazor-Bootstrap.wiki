@@ -16,6 +16,14 @@ The `Alert` component exposes the following public parameters.
 |FadeOnDismiss|bool|Specifies whether to fade the alert when dismissed. Has no affect on alerts that are not dismissible.|
 
 
+Methods
+-------
+
+|||
+|---|---|
+|`public async Task DismissAsync()`|Dismisses the `Alert` component. Requires that the `IsDismissible` property is set to `true`. If not, the method will throw an `InvalidOperationException` exception.|
+
+
 Examples
 -------
 Below are a few examples of how to use the `Alert` component.
