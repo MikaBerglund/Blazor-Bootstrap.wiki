@@ -13,8 +13,7 @@ First you need to have a Blazor application that you want to use Blazor Bootstra
 
 
 ### Referencing Blazor Bootstrap
-Download the code or clone the repository for instance as a submodule to your main repository, and add a reference to the `BlazorBootstrap.Components` library, which is available on Github at [github.com/MikaBerglund/Blazor-Bootstrap](https://github.com/MikaBerglund/Blazor-Bootstrap).
-
+Download the code or clone the [**Blazor Bootstrap** repository](https://github.com/MikaBerglund/Blazor-Bootstrap), for instance as a submodule to your main repository, and add a reference to the [`BlazorBootstrap.Components`](https://github.com/MikaBerglund/Blazor-Bootstrap/tree/master/BlazorBootstrap.Components) library.
 
 
 ### Configure Bootstrap
