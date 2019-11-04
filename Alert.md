@@ -36,7 +36,7 @@ Methods
 
 
 Examples
--------
+--------
 Below are a few examples of how to use the `Alert` component.
 
 ### Basic Usage
