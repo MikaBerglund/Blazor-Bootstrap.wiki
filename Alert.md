@@ -12,8 +12,18 @@ The `Alert` component exposes the following public parameters.
 
 |Name|Type|Description|
 |----|----|-----------|
+|HeadingText|string|The text to put in the heading of the alert.|
 |IsDismissible|bool|Specifies whether the alert can be dismissed. If set to `true`, a close icon will be added to the alert's top-right corner.|
 |FadeOnDismiss|bool|Specifies whether to fade the alert when dismissed. Has no affect on alerts that are not dismissible.|
+
+
+Template Parameters
+-------------------
+
+The Alert component also exposes the following template parameters.
+|Name|Description|
+|----|-----------|
+|AlertHeading|Enables you to customize the contents of the alert heading, if the `HeadingText` parameter is not enough for your requirements. Usage is demonstrated in the samples below.|
 
 
 Methods
@@ -74,6 +84,15 @@ An alert can also be dismissed from custom code, like from the click of a button
 
 
 ### Headings and Links
+To add a heading to your `Alert` component, you can simply use the `HeadingText` parameter.
+
+``` HTML
+<Alert Color="NamedColor.Warning" HeadingText="Heads Up!">
+    You are about to perform an action that we cannot undo. Are you absolutely sure?
+</Alert>
+```
+
+
 This is a more advanced example of how to use headings and links with the `Alert` component. This sample also uses the [`AlertLink`](AlertLink) component.
 
 ``` HTML
@@ -88,5 +107,7 @@ This is a more advanced example of how to use headings and links with the `Alert
     </ChildContent>
 </Alert>
 ```
+
+
 
 > Please note! If you use one of the template parameters, such as the `<AlertHeading>` in the sample above, then you must also explicitly use the `<ChildContent>` parameter to add the contents for the alert.
