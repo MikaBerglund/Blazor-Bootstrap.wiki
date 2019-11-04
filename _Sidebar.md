@@ -2,6 +2,7 @@ Contents
 ========
 
 - [Home](Home)
+- [Design Principles](Design-Principles)
 - Components
     - [Alert](Alert)
     - [AlertLink](AlertLink)

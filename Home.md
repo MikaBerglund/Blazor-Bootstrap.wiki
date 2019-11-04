@@ -5,7 +5,7 @@ Blazor Bootstrap
 
 Getting Started
 ---------------
-This section outlines the steps you need to take to start using **Blazor Bootstrap** in your Blazor application.
+This section outlines the steps you need to take to start using **Blazor Bootstrap** in your Blazor application. Be also sure to check the [Design Principles](Design-Principles) to better understand why the components are design the way they are.
 
 
 ### Create a Blazor Application

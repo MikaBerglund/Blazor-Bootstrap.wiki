@@ -1,0 +1,27 @@
+Blazor Bootstrap Design Principles
+==================================
+
+**Blazor Bootstrap** aims to make using Bootstrap easier **with** Blazor Bootstrap than **without** it. This is achieved mainly by making sure that with Blazor Bootstrap you:
+- write less markup
+- have less to remember
+- can rely on intellisense and auto-complete
+
+Write Less Markup
+-----------------
+Many of Bootstrap's components require a lot of HTML markup. There are various levels of nested `<div>` elements with a numerous amount of CSS classes you have to specify on them.
+
+A lot of this markup can be embedded in the Razor components provided by Blazor Bootstrap so that developers need to write less boilerplate markup.
+
+
+Have Less to Remember
+---------------------
+The foundation for Bootstrap is built on CSS classes that when applied to one or more HTML elements, give the element a certain look or layout. There's quite a lot of CSS classes in Bootstrap that you need to remember.
+
+Blazor Bootstrap defines enum types that represent sets of CSS classes. These are exposed through parameters in the components provided by Blazor Bootstrap.
+
+Blazor Bootstrap also exposes template parameters that you use to provide markup that is placed in various nested HTML elements produced by the component. This way, you don't have to remember all the nested elements that are required to make a Bootstrap component.
+
+
+Rely on IntelliSense and Auto-Complete
+--------------------------------------
+This is tightly related to the previous point about having less to remember. It is still worth mentioning that by leveraging parameters, enum types and constants, and naming the parameters in a sensible way, and not shortening them to one or two characters as Bootstrap does (for a good reason though), authoring Bootstrap components with Blazor Bootstrap becomes more intuitive, and you need to consult the Bootstrap documentation less.
