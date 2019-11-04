@@ -20,7 +20,8 @@ The `Alert` component exposes the following public parameters.
 Template Parameters
 -------------------
 
-The Alert component also exposes the following template parameters.
+The `Alert` component also exposes the following template parameters.
+
 |Name|Description|
 |----|-----------|
 |AlertHeading|Enables you to customize the contents of the alert heading, if the `HeadingText` parameter is not enough for your requirements. Usage is demonstrated in the samples below.|
