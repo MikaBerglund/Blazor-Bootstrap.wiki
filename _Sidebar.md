@@ -12,8 +12,10 @@ Contents
   - [Button](Button)
   - [Card](Card)
   - [Carousel](Carousel)
+  - [Div](Div)
   - [Heading](Heading)
   - [Link](Link)
+  - [Paragraph](Paragraph)
 - Utilities
   - [Spacing](Spacing)
   - [Shadows](Shadows)
