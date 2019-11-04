@@ -9,6 +9,7 @@ Contents
   - [Badge](Badge)
   - [Blockquote](Blockquote)
   - [Breadcrumb](Breadcrumb)
+    - [BreadcrumbItem](BreadcrumbItem)
   - [Button](Button)
   - [Card](Card)
   - [Carousel](Carousel)
