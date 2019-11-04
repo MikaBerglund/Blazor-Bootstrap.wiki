@@ -35,6 +35,14 @@ Methods
 |`DismissAsync()`|Dismisses the `Alert` component. Requires that the `IsDismissible` property is set to `true`. If not, the method will throw an `InvalidOperationException` exception.|
 
 
+Events
+------
+
+|Name|Argument Type|Description|
+|----|-------------|-----------|
+|OnDismissed|AlertBase|Fired when the alert has been dismissed. The argument delivered with the event is the reference to the alert that was dismissed.|
+
+
 Examples
 --------
 Below are a few examples of how to use the `Alert` component.
@@ -81,6 +89,28 @@ An alert can also be dismissed from custom code, like from the click of a button
 </Alert>
 
 <Button OnClick="async () => await myAlert.DismissAsync()">Dismiss</Button>
+```
+
+
+### Handling Dismissal Events
+
+You can add code that is triggered when the `Alert` component has been dismissed.
+
+``` HTML
+@code {
+    bool isDismissed = false;
+}
+
+<Alert Color="NamedColor.Info" IsDismissible="true" FadeOnDismiss="true" HeadingText="Handling Dismissal" OnDismissed="async () => isDismissed = true">
+    This alert is hooked up with an event handler that is fired when the alert is dismissed.
+</Alert>
+
+@if (isDismissed)
+{
+    <Alert Color="NamedColor.Success" IsDismissible="true" FadeOnDismiss="true">
+        The alert was successfully dismissed.
+    </Alert>
+}
 ```
 
 
