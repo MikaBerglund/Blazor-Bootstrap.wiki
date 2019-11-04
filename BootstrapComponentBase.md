@@ -30,7 +30,7 @@ This class exposes the following public parameter properties.
 |PaddingLeft|[Spacing?](Spacing)|The left padding of the component.|
 |PaddingX|[Spacing?](Spacing)|The left and right padding of the component.|
 |PaddingY|[Spacing?](Spacing)|The top and bottom padding of the component.|
-|Shadow|[ShadowSize?](ShadowSize)|Different shadow sizes for the component.|
+|Shadow|[ShadowSize?](Shadows)|Different shadow sizes for the component.|
 
 
 Template Parameters
