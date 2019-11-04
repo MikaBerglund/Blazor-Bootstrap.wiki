@@ -16,6 +16,7 @@ Contents
   - [Heading](Heading)
   - [Link](Link)
   - [Paragraph](Paragraph)
+  - [Span](Span)
 - Utilities
   - [Spacing](Spacing)
   - [Shadows](Shadows)
