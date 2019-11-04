@@ -11,6 +11,8 @@ Contents
   - [Breadcrumb](Breadcrumb)
     - [BreadcrumbItem](BreadcrumbItem)
   - [Button](Button)
+    - [ButtonGroup](ButtonGroup)
+    - [ButtonToolbar](ButtonToolbar)
   - [Card](Card)
   - [Carousel](Carousel)
   - [Div](Div)
