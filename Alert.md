@@ -13,7 +13,7 @@ The `Alert` component exposes the following public parameters.
 |Name|Type|Description|
 |----|----|-----------|
 |Heading|string|The text to put in the heading of the alert.|
-|HeadingTemplate|RenderFragment|Enables you to customize the heading if you need more than just the text in `Heading` for the heading of your alert. Usage is demonstrated in the samples below.|
+|HeadingTemplate|RenderFragment|Enables you to customize the heading if you need more than just the text in `Heading` for the heading of your alert. Usage is demonstrated in the samples below. See [Bootstrap documentation](https://getbootstrap.com/docs/4.3/components/alerts/#additional-content) for details on how to build an alert heading.|
 |IsDismissible|bool|Specifies whether the alert can be dismissed. If set to `true`, a close icon will be added to the alert's top-right corner.|
 |FadeOnDismiss|bool|Specifies whether to fade the alert when dismissed. Has no affect on alerts that are not dismissible.|
 
@@ -119,7 +119,9 @@ This is a more advanced example of how to use headings and links with the `Alert
 
 ``` HTML
 <Alert Color="NamedColor.Info">
-    <AlertHeading>Please Note!</AlertHeading>
+    <HeadingTemplate>
+        <Heading Level="HeadingLevel.H4" class="alert-heading">Please Note!</Heading>
+    </HeadingTemplate>
     <ChildContent>
         This is the body of the alert with a few links.
         <ul>
