@@ -3,7 +3,7 @@ Card Component
 
 The [Card component](https://getbootstrap.com/docs/4.3/components/card/) is a flexible container with lots of variants.
 
-Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Alert
+Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Card
 
 
 Parameters
