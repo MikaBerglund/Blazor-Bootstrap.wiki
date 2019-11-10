@@ -10,8 +10,8 @@ Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|Items|`IReadOnlyList<BreadcrumbItem>`|A collection of [`BreadcrumbItem`](BreadcrumbItem) items to display in the component.|
-|ItemTemplate|`RenderFragment<BreadcrumbItem>`|The template to use to display each item with. If not specified, a default template is used.|
+|Items|IEnumerable&lt;[ILink](ILink)&gt;|A collection of the items to show in the Breadcrumb component.|
+|ItemTemplate|RenderFragment&lt;[ILink](ILink)&gt;|The template to use to display each link with. If not specified, a default template is used.|
 
 
 Examples

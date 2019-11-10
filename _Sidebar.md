@@ -5,11 +5,10 @@ Contents
 - [Design Principles](Design-Principles)
 - Components
   - [Alert](Alert)
-    - [AlertLink](AlertLink)
+  - [AlertLink](AlertLink)
   - [Badge](Badge)
   - [Blockquote](Blockquote)
   - [Breadcrumb](Breadcrumb)
-    - [BreadcrumbItem](BreadcrumbItem)
   - [Button](Button)
   - [ButtonGroup](ButtonGroup)
   - [ButtonToolbar](ButtonToolbar)
