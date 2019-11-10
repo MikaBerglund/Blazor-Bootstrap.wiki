@@ -21,7 +21,7 @@ Parameters
 |ImageTemplate|RenderFragment&lt;string&gt;|Allows you to customize how the image is rendered. The context of the template is a string containing the URL specified in `ImageUrl`. Also consider using the [CardImage](CardImage) component.|
 |Links|IEnumerable&lt;[ILink](ILink)&gt;|A collection of links to show in the card. Each link can be customized by specifying a template on `LinkTemplate`.|
 |LinkTemplate|RenderFragment&lt;[ILink](ILink)&gt;|Allows you to customize how links are displayed in the card. The context for the template is the [`ILink`](ILink) implementation that represents the link to display by the template.|
-|LinkSectionTemplate|RenderFragment|Allows you to customize how the links section is rendered in the Card.|
+|LinkSectionTemplate|RenderFragment&lt;IEnumerable&lt;[ILink](ILink)&gt;&gt;|Allows you to customize how the links section is rendered in the Card.|
 |Subtitle|string|The subtitle for the card.|
 |SubtitleTemplate|RenderFragment&lt;string&gt;|Allows you to customize how the subitle is rendered. The context for the template is a string containing the subtitle specified on the `Subtitle` property.|
 |Text|string|Defines the text to be shown in the Card. Each line in the text will be rendered as a separate [`Paragraph`](Paragraph).|
