@@ -3,6 +3,12 @@ Blazor Bootstrap
 
 [**Blazor Bootstrap**](https://github.com/MikaBerglund/Blazor-Bootstrap) defines [Bootstrap components](https://getbootstrap.com/docs/4.3/components/) as [Razor components](https://docs.microsoft.com/en-us/aspnet/core/blazor/components) that are designed to be used in [Blazor applications](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor). These components make it easier to leverage *Bootstrap* in your *Blazor* applications.
 
+
+Live Demo
+---------
+
+A live demo containing all of the components in Blazor Bootstrap is available as a WebAssembly version at [blazorbootstrapdemo.z16.web.core.windows.net](https://blazorbootstrapdemo.z16.web.core.windows.net/).
+
 Getting Started
 ---------------
 This section outlines the steps you need to take to start using **Blazor Bootstrap** in your Blazor application. Be also sure to check the [Design Principles](Design-Principles) to better understand why the components are design the way they are.
