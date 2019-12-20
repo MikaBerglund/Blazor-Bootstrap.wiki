@@ -1,5 +1,5 @@
 Alert Component
-==============
+===============
 
 The [Alert component](https://getbootstrap.com/docs/4.3/components/alerts/) is used to provide feedback messages, typically in response to user actions.
 

@@ -61,5 +61,5 @@ Handling click events in a button.
         count++;
     }
 }
-<Button Color="NamedColor.Dark" IsOutline="true" @onclick="this.OnCountClick">Count: <Badge Color="NamedColor.Primary">@count</Badge></Button>
+<Button Color="NamedColor.Dark" IsOutline="true" OnClick="this.OnCountClick">Count: <Badge Color="NamedColor.Primary">@count</Badge></Button>
 ```

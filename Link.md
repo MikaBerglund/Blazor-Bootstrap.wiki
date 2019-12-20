@@ -3,7 +3,7 @@ Link Component
 
 The Link component encapsulates the `<a>` element, and adds utilities for links that Bootstrap provides.
 
-Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Alert
+Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Link
 
 
 Parameters
