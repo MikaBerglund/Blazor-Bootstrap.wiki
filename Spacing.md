@@ -15,4 +15,26 @@ These values are defined in the [`Spacing`](https://github.com/MikaBerglund/Blaz
 - `Four`
 - `Five`
 
-This enumeration is used in the Margin, MarginTop, MarginRight, MarginBottom, MarginLeft, MarginX, MarginY, Padding, PaddingTop, PaddingRight, PaddingBottom, PaddingLeft, PaddingX and PaddingY parameters. Since they are all defined in the [`BootstrapComponentBase`](BootstrapComponentBase), they are available to all components defined by Blazor Bootstrap, since all Blazor Bootstrap components inherit from this base class, either directly or indirectly.
+This enumeration is used in the `Margin`, `MarginTop`, `MarginRight`, `MarginBottom`, `MarginLeft`, `MarginX`, `MarginY`, `Padding`, `PaddingTop`, `PaddingRight`, `PaddingBottom`, `PaddingLeft`, `PaddingX` and `PaddingY` parameters. Since they are all defined in the [`BootstrapComponentBase`](BootstrapComponentBase), they are available to all components defined by Blazor Bootstrap, since all Blazor Bootstrap components inherit from this base class, either directly or indirectly.
+
+
+Examples
+--------
+
+Use the `MarginX` property to center align an element.
+
+``` HTML
+
+<Span MaringX="Spacing.Auto">
+    This text is centered.
+</Span>
+```
+
+You can also use the same mechanism to right-align an element.
+
+``` HTML
+
+<Span MaringLeft="Spacing.Auto">
+    This text is right aligned.
+</Span>
+```
