@@ -6,6 +6,12 @@ The [Dropdown component](https://getbootstrap.com/docs/4.3/components/dropdowns/
 Inheritance [BootstrapComponentBase](BootstrapComponentBase) -> Dropdown
 
 
+Live Demo
+---------
+
+See the `Dropdown` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/dropdowns
+
+
 Child Components
 ----------------
 

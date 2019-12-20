@@ -6,6 +6,12 @@ The [Navbar component](https://getbootstrap.com/docs/4.3/components/navbar/) is 
 Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Navbar
 
 
+Live Demo
+---------
+
+See the `Navbar` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/navbars
+
+
 Parameters
 ----------
 

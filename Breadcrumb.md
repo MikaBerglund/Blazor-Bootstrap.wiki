@@ -5,6 +5,13 @@ The [Breadcrumb component](https://getbootstrap.com/docs/4.3/components/breadcru
 
 Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Breadcrumb
 
+
+Live Demo
+---------
+
+See the `Breadcrumb` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/breadcrumbs
+
+
 Parameters
 ----------
 
