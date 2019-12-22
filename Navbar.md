@@ -33,28 +33,35 @@ Examples
 The following example shows the basic constructs of a `Navbar` component.
 
 ``` HTML
-
 <Navbar BrandText="Site Name" BrandUrl="/">
     <NavbarNav>
         <NavItem Url="Page1" Text="Page 1" />
         <NavItem Url="Page1" Text="Page 2" />
     </NavbarNav>
 </Navbar>
+
 ```
 
 Adding a brand image to the Navbar component.
 
 ``` HTML
-
 <Navbar BrandText="Site Name" BrandUrl="/" BrandImageUrl="/img/logo.svg">
     ...
 </Navbar>
+
+```
+
+You can set the breakpoint at which the Navbar expands from a collapsed, mobile friendly menu to a full navigation menu. The options available are defined in the [`NavbarExpandBreakpoint`](NavbarExpandBreakpoint) enumeration.
+
+``` HTML
+<Navbar BrandText="Blazor Bootstrap" ExpandAt="NavbarExpandBreakpoint.SM">
+</Navbar>
+
 ```
 
 You can also specify multiple sections on the Navbar, and for instance align the last section to the right with the help of the [`Spacing`](Spacing) utility.
 
 ``` HTML
-
 <Navbar BrandText="Navbar">
     <NavbarNav>
         <NavItem Url="Page1" Text="Page 1" />
@@ -64,12 +71,12 @@ You can also specify multiple sections on the Navbar, and for instance align the
         <NavItem Url="/help" Text="Help" />
     </NavbarNav>
 </Navbar>
+
 ```
 
 The `Navbar` component also supports dropdown menus.
 
 ``` HTML
-
 <Navbar BrandText="Navbar">
     <NavbarNav>
         <NavItem Url="Page1" Text="Page 1" />
@@ -88,12 +95,12 @@ The `Navbar` component also supports dropdown menus.
         </DropdownNavItem>
     </NavbarNav>
 </Navbar>
+
 ```
 
 The `NavbarNav` component also supports the menu items to be specified in the `Items` collection property to enable for more dynamic menu construction.
 
 ``` HTML
-
 @code {
     List<MenuItem> items = new List<MenuItem>
     {
@@ -114,4 +121,6 @@ The `NavbarNav` component also supports the menu items to be specified in the `I
 <Navbar BrandText="Blazor Bootstrap">
     <NavbarNav Items="@this.items" />
 </Navbar>
+
 ```
+
