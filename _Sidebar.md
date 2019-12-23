@@ -31,6 +31,7 @@ Contents
     - [DropdownToggleButton](DropdownToggleButton)
     - [DropdownToggleLink](DropdownToggleLink)
   - [Heading](Heading)
+  - [Modal](Modal)
   - [Navbar](Navbar)
   - [Paragraph](Paragraph)
   - [Span](Span)
