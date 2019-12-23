@@ -83,10 +83,8 @@ The use of the [`ModalFooter`](ModalFooter) component is optional, but it adds p
 <Modal>
     <FooterTemplate>
         <ModalFooter>
-            <Div MarginLeft="Spacing.Auto">
-                <Button Color="NamedColor.Primary">OK</Button>
-                <Button Color="NamedColor.Light" MarginLeft="Spacing.One">Cancel</Button>
-            </Div>
+            <Button Color="NamedColor.Primary">OK</Button>
+            <Button Color="NamedColor.Light" MarginLeft="Spacing.One">Cancel</Button>
         </ModalFooter>
     </FooterTemplate>
 </Modal>
