@@ -11,6 +11,7 @@ Live Demo
 
 See the `Alert` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/alerts
 
+
 Parameters
 ----------
 The `Alert` component exposes the following public parameters.
