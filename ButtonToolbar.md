@@ -1,7 +1,7 @@
 ButtonToolbar Component
 =======================
 
-The [ButtonToolbar component](https://getbootstrap.com/docs/4.3/components/button-group/#button-toolbar) combines sets of [`ButtonGroup`](ButtonGroup) components together into a toolbar.
+The [ButtonToolbar component](https://getbootstrap.com/docs/4.4/components/button-group/#button-toolbar) combines sets of [`ButtonGroup`](ButtonGroup) components together into a toolbar.
 
 Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Button
 

@@ -15,4 +15,4 @@ Defines constants for the colors Bootstrap defines. The colors are defined as:
 - `Black50`
 
 
-To read more about these colors, have a look at [Bootstrap Theming](https://getbootstrap.com/docs/4.3/getting-started/theming/).
+To read more about these colors, have a look at [Bootstrap Theming](https://getbootstrap.com/docs/4.4/getting-started/theming/).

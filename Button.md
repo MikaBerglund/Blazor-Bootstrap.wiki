@@ -1,7 +1,7 @@
 Button Component
 ----------------
 
-The [Button component](https://getbootstrap.com/docs/4.3/components/buttons/) in Bootstrap is probably one of the most vertsatile component, since it is used for so many things, from forms and dialogs to custom navigation etc.
+The [Button component](https://getbootstrap.com/docs/4.4/components/buttons/) in Bootstrap is probably one of the most vertsatile component, since it is used for so many things, from forms and dialogs to custom navigation etc.
 
 See also [`ButtonGroup`](ButtonGroup) and [`ButtonToolbar`](ButtonToolbar) for variations on grouping `Button` components.
 

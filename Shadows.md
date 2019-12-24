@@ -10,4 +10,4 @@ The Shadow parameter is types as the [`ShadowSize`](https://github.com/MikaBergl
 - `Regular`
 - `Large`
 
-Read more about the [Bootstrap shadow utility](https://getbootstrap.com/docs/4.3/utilities/shadows/).
+Read more about the [Bootstrap shadow utility](https://getbootstrap.com/docs/4.4/utilities/shadows/).

@@ -1,7 +1,7 @@
 Dropdown Component
 ==================
 
-The [Dropdown component](https://getbootstrap.com/docs/4.3/components/dropdowns/) is a contextual overlay that displays a list of links and other elements. The `Dropdown` can be toggled.
+The [Dropdown component](https://getbootstrap.com/docs/4.4/components/dropdowns/) is a contextual overlay that displays a list of links and other elements. The `Dropdown` can be toggled.
 
 Inheritance [BootstrapComponentBase](BootstrapComponentBase) -> Dropdown
 

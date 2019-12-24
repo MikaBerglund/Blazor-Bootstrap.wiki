@@ -1,7 +1,7 @@
 Heading Component
 -----------------
 
-The [`Heading`](https://getbootstrap.com/docs/4.3/content/typography/#headings) component shows different levels of headings.
+The [`Heading`](https://getbootstrap.com/docs/4.4/content/typography/#headings) component shows different levels of headings.
 
 Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Heading
 

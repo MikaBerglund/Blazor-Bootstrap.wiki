@@ -3,7 +3,7 @@ Spacing
 
 All components defined in Blazor Bootstrap support a common set of shorthand functionality for defining spacing for components as margins and paddings.
 
-Bootstrap defines 7 different values for different sizes of spacing, as you can see from the [Bootstrap documentation](https://getbootstrap.com/docs/4.3/utilities/spacing/#notation).
+Bootstrap defines 7 different values for different sizes of spacing, as you can see from the [Bootstrap documentation](https://getbootstrap.com/docs/4.4/utilities/spacing/#notation).
 
 These values are defined in the [`Spacing`](https://github.com/MikaBerglund/Blazor-Bootstrap/blob/master/BlazorBootstrap.Components/Spacing.cs) enumeration. The enumeration defines the following constants.
 

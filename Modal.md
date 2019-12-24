@@ -1,7 +1,7 @@
 Modal Component
 ============
 
-The [`Modal`](https://getbootstrap.com/docs/4.3/components/modal/) component enables you to add dialogs to your site or application for lightboxes, user notification, or virtually any kind of custom content that you want to have the user focus on.
+The [`Modal`](https://getbootstrap.com/docs/4.4/components/modal/) component enables you to add dialogs to your site or application for lightboxes, user notification, or virtually any kind of custom content that you want to have the user focus on.
 
 
 Live Demo
