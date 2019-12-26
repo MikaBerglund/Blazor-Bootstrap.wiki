@@ -47,7 +47,7 @@ Then, just before the closing `</body>` tag on your HTML document, add the follo
 After the `<script>` references above, add the following script reference.
 
 ``` HTML
-    <script src="_content/BlazorBootstrap.Components/blazorbs.js"></script>
+    <script src="_content/BlazorBootstrap.Components/bbs.js"></script>
 ```
 
 > Please note! The `BlazorBootstrap.Components` library will automatically expose the above script file in any ASP.NET Core web application that references it. Read more about this on [Consume content from a referenced RCL](https://docs.microsoft.com/en-us/aspnet/core/razor-pages/ui-class?view=aspnetcore-3.0&tabs=visual-studio#consume-content-from-a-referenced-rcl).
