@@ -6,6 +6,12 @@ The [`Heading`](https://getbootstrap.com/docs/4.4/content/typography/#headings) 
 Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Heading
 
 
+Live Demo
+---------
+
+See the `Heading` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/modals
+
+
 Parameters
 ----------
 
