@@ -1,9 +1,9 @@
-ColoredBootstrapComponent Class
+ColoredBootstrapComponentBase Class
 ===============================
 
-The `ColoredBootstrapComponent` class is the base class for all components supporting color theming, such as the [`Button`](Button) component.
+The `ColoredBootstrapComponentBase` class is the base class for all components supporting color theming, such as the [`Button`](Button) component.
 
-Inheritance: [BootstrapComponentBase](BootstrapComponentBase) -> ColoredBootstrapComponent
+Inheritance: [BootstrapComponentBase](BootstrapComponentBase) -> ColoredBootstrapComponentBase
 
 
 Parameters

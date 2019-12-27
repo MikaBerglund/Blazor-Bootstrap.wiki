@@ -30,3 +30,17 @@ Parameters
 |TitleTemplate|RenderFragment&lt;string&gt;|Allows you to customize how the title is rendered. The context for the template is a string containing the title specified in `Title`. Consider also using the [CardTitle](CardTitle) component.|
 
 
+Child Components
+----------------
+
+The following components are typically used with a `Card`.
+
+- [CardBody](CardBody)
+- [CardFooter](CardFooter)
+- [CardGroup](CardGroup)
+- [CardHeader](CardHeader)
+- [CardImage](CardImage)
+- [CardLink](CardLink)
+- [CardSubtitle](CardSubtitle)
+- [CardText](CardText)
+- [CardTitle](CardTitle)
