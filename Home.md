@@ -7,7 +7,7 @@ Blazor Bootstrap
 Live Demo
 ---------
 
-A live demo containing all of the components in Blazor Bootstrap is available as a WebAssembly version at https://blazorbootstrapdemo.z16.web.core.windows.net/.
+A live demo containing all of the components in Blazor Bootstrap is available as a WebAssembly version at https://mikaberglund.github.io/Blazor-Bootstrap/.
 
 
 Getting Started
