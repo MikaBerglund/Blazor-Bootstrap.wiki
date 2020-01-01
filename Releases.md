@@ -7,7 +7,7 @@ Planned Releases
 
 The following upcoming releases for Blazor Bootstrap have been defined.
 
-- [v1.0](ReleaseNotes/v1.0.md) - 2020/Q1
+- [v1.0](Release-v1.0.md) - 2020/Q1
 
 
 Releases Before v1.0
