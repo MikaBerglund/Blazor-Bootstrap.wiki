@@ -36,3 +36,4 @@ Contents
 - Layout Utilities
   - [Spacing](Spacing)
   - [Shadows](Shadows)
+- [Releases](Releases)
