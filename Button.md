@@ -16,24 +16,23 @@ Parameters
 |IsActive|bool|Specifies if the button is active. An active button is visually slightly different from in inactive button. An inactive button must *not* be confused with a disabled button.|
 |IsBlockLevel|bool|Specifies if the button is a block-level button.|
 |IsDisabled|bool|Specifies if the button is disabled.|
-|IsLink|bool|Specifies if the button is visually displayed as a link instead of a button.|
 |IsOutline|bool|Specifies if the button is just outlined and not filled with the configured color.|
 |IsSubmit|bool|Specifies if the button is a submit button. A submit button is the default button on a form.|
-|Link|string|Makes the button into a link (`<a>` element) and specifies the given link as the `href` attribute value.|
 |Size|[ButtonSize?](ButtonSize)|Specifies the size of the button. The default size is `ButtonSize.Normal`.|
 
 
 Events
 ------
 
-|Name|Argument Type|Description|
-|----|-------------|-----------|
-|OnClick|MouseEventArgs|Fires when the button is clicked.|
+|Name|Description|
+|----|-----------|
+|Clicked|Fires when the button is clicked.|
 
 
 Examples
 --------
 
+### Basic Usage
 Basic usage examples of different kinds of buttons.
 
 ``` HTML
@@ -48,8 +47,10 @@ Basic usage examples of different kinds of buttons.
 <Button Color="NamedColor.Light">Light</Button>
 <Button Color="NamedColor.Dark">Dark</Button>
 <Button IsLink="true" Link="http://github.com">Link</Button>
+
 ```
 
+### Handling Clicks
 Handling click events in a button.
 
 ``` HTML
@@ -61,5 +62,9 @@ Handling click events in a button.
         count++;
     }
 }
-<Button Color="NamedColor.Dark" IsOutline="true" OnClick="this.OnCountClick">Count: <Badge Color="NamedColor.Primary">@count</Badge></Button>
+<Button Color="NamedColor.Dark" IsOutline="true" Clicked="this.OnCountClick">
+    Count:
+    <Badge Color="NamedColor.Primary">@count</Badge>
+</Button>
+
 ```
