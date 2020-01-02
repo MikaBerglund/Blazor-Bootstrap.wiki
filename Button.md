@@ -50,6 +50,92 @@ Basic usage examples of different kinds of buttons.
 
 ```
 
+### Outline Buttons
+Create more lightweight version of the standard coloured buttons with outline buttons.
+
+``` HTML
+<Button Color="NamedColor.Primary" IsOutline="true">
+    Outline Button
+</Button>
+
+```
+
+### Button Sizes
+Buttons can have different sizes.
+
+``` HTML
+
+<Button Size="ButtonSize.Large">Large</Button>
+<Button>Normal</Button>
+<Button Size="ButtonSize.Small">Small</Button>
+
+```
+
+### Block-Level Buttons
+With block-level buttons you can fill the entire horizontal space.
+
+``` HTML
+<Button IsBlockLevel="true">Block-Level Button</Button>
+
+```
+
+### Button States
+Buttons can have different states.
+
+``` HTML
+<Button Color="NamedColor.Primary" IsActive="true">Active</Button>
+<Button Color="NamedColor.Primary" IsDisabled="true">Disabled</Button>
+
+```
+
+### Button Groups
+Buttons can be grouped togehter with a [`ButtonGroup`](ButtonGroup) component.
+
+``` HTML
+<ButtonGroup>
+    <Button Color="NamedColor.Success">Left</Button>
+    <Button Color="NamedColor.Info">Middle</Button>
+    <Button Color="NamedColor.Warning">Right</Button>
+</ButtonGroup>
+
+```
+
+### Button Group Sizes
+Button groups can be sized. Each button in the group will inherit the size of the group.
+
+``` HTML
+<ButtonGroup Size="ButtonSize.Large">
+    <Button Color="NamedColor.Success">Left</Button>
+    <Button Color="NamedColor.Info">Middle</Button>
+    <Button Color="NamedColor.Warning">Right</Button>
+</ButtonGroup>
+<ButtonGroup Size="ButtonSize.Small">
+    <Button Color="NamedColor.Success">Left</Button>
+    <Button Color="NamedColor.Info">Middle</Button>
+    <Button Color="NamedColor.Warning">Right</Button>
+</ButtonGroup>
+
+```
+
+### Button Toolbars
+With the [`ButtonToolbar`](ButtonToolbar) component you can wrap multiple [`ButtonGroup`](ButtonGroup) components into one unit for more advanced scenarios.
+
+``` HTML
+<ButtonToolbar>
+    <ButtonGroup Size="ButtonSize.Large">
+        <Button Color="NamedColor.Success">Left</Button>
+        <Button Color="NamedColor.Info">Middle</Button>
+        <Button Color="NamedColor.Warning">Right</Button>
+    </ButtonGroup>
+    <ButtonGroup Size="ButtonSize.Small" MarginLeft="Spacing.Two">
+        <Button Color="NamedColor.Success">Left</Button>
+        <Button Color="NamedColor.Info">Middle</Button>
+        <Button Color="NamedColor.Warning">Right</Button>
+    </ButtonGroup>
+</ButtonToolbar>
+
+```
+
 ### Handling Clicks
 Handling click events in a button.
 
