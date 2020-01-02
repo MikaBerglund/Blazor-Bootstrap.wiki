@@ -6,12 +6,6 @@ The [Alert component](https://getbootstrap.com/docs/4.4/components/alerts/) is u
 Inheritiance [ColoredBootstrapComponentBase](ColoredBootstrapComponentBase) -> Alert
 
 
-Live Demo
----------
-
-See the `Alert` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/alerts
-
-
 Parameters
 ----------
 The `Alert` component exposes the following public parameters.
