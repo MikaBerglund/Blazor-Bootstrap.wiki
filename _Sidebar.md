@@ -31,6 +31,7 @@ Contents
   - [Paragraph](Paragraph)
   - [Span](Span)
   - [Spinner](Spinner)
+  - [Toast](Toast)
 - Layout Components
   - [Container](Container)
 - Layout Utilities
