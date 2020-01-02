@@ -46,7 +46,6 @@ Basic usage examples of different kinds of buttons.
 <Button Color="NamedColor.Info">Info</Button>
 <Button Color="NamedColor.Light">Light</Button>
 <Button Color="NamedColor.Dark">Dark</Button>
-<Button IsLink="true" Link="http://github.com">Link</Button>
 
 ```
 
