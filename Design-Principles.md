@@ -21,9 +21,14 @@ Blazor Bootstrap defines enum types that represent sets of CSS classes. These ar
 
 Blazor Bootstrap also exposes template parameters that you use to provide markup that is placed in various nested HTML elements produced by the component. This way, you don't have to remember all the nested elements that are required to make a Bootstrap component.
 
-Many Bootstrap components, such as the [`Modal`](Modal) provides interaction functionality through the Bootstrap JavaScript API. Blazor Bootstrap takes care of all JavaScript communication with the Bootstrap JavaScript API and exposes methods on the components as regular methods that you simply call from your C# code.
-
 
 Rely on IntelliSense and Auto-Complete
 --------------------------------------
 This is tightly related to the previous point about having less to remember. It is still worth mentioning that by leveraging parameters, enum types and constants, and naming the parameters in a sensible way, and not shortening them to one or two characters as Bootstrap does (for a good reason though), authoring Bootstrap components with Blazor Bootstrap becomes more intuitive, and you need to consult the Bootstrap documentation less.
+
+
+Write no JavaScript
+-------------------
+Blazor Bootstrap leverages the fact that you don't have to write JavaScript in Blazor applications. Many Bootstrap components, such as the [`Modal`](Modal) provides interaction functionality through the Bootstrap JavaScript API. Blazor Bootstrap takes care of all JavaScript communication with the Bootstrap JavaScript API and exposes methods on the components as regular methods that you simply call from your C# code.
+
+If you want, you can still interact with your UI elements using the Bootstrap JavaScript APIs, but Blazor Bootstrap gives you the option to rely purely on C# if you want to.
