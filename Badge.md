@@ -6,12 +6,6 @@ The [Badge component](https://getbootstrap.com/docs/4.4/components/badge/) is us
 Inheritiance [ColoredBootstrapComponentBase](ColoredBootstrapComponentBase) -> Badge
 
 
-Live Demo
----------
-
-See the `Badge` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/badges
-
-
 Parameters
 ----------
 The `Badge` component exposes the following public parameters.
