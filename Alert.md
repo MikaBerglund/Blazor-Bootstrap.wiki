@@ -29,9 +29,10 @@ Methods
 Events
 ------
 
-|Name|Argument Type|Description|
-|----|-------------|-----------|
-|OnDismissed|AlertBase|Fired when the alert has been dismissed. The argument delivered with the event is the reference to the alert that was dismissed.|
+|Name|Description|
+|----|-----------|
+|OnDismiss|Fired when the dismissal of the `Alert` has started, but not yet fully completed.|
+|OnDismissed|Fired when the `Alert` has been dismissed. The argument delivered with the event is the reference to the alert that was dismissed.|
 
 
 Examples
@@ -79,7 +80,7 @@ An alert can also be dismissed from custom code, like from the click of a button
     This is a simple alert that displays a success message.
 </Alert>
 
-<Button OnClick="async () => await myAlert.DismissAsync()">Dismiss</Button>
+<Button OnClicked="async () => await myAlert.DismissAsync()">Dismiss</Button>
 ```
 
 
@@ -92,7 +93,7 @@ You can add code that is triggered when the `Alert` component has been dismissed
     bool isDismissed = false;
 }
 
-<Alert Color="NamedColor.Info" IsDismissible="true" FadeOnDismiss="true" HeadingText="Handling Dismissal" OnDismissed="async () => isDismissed = true">
+<Alert Color="NamedColor.Info" IsDismissible="true" FadeOnDismiss="true" HeadingText="Handling Dismissal" OnDismissed="() => isDismissed = true">
     This alert is hooked up with an event handler that is fired when the alert is dismissed.
 </Alert>
 
