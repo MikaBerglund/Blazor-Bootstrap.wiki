@@ -27,6 +27,134 @@ Parameters
 |TitleTemplate|RenderFragment&lt;string&gt;|Allows you to customize how the title is rendered. The context for the template is a string containing the title specified in `Title`. Consider also using the [CardTitle](CardTitle) component.|
 
 
+Examples
+--------
+These code samples show you how you use the `Card` component.
+
+### Basic Cards
+With a few parameters you get up and running with cards.
+
+``` HTML
+@code {
+    // Create a collection of links to be used
+    // on cards.
+    IEnumerable<ILink> links = new[]
+    {
+        new Link { Text = "Cards", Url = "cards" },
+        new Link { Text = "Alerts", Url = "alerts" },
+        new Link { Text = "Modals", Url = "modals" },
+    }
+}
+
+<Card Title="Simple Card" Subtitle="How to use the Card component" Text="This is a sample of a very simple usage of the Card component." />
+
+<Card Title="Simple Card" Subtitle="Sample card usage" Text="This is a simple card with a few links added to the bottom of the card." Links="this.links" />
+
+<Card Title="Link Card" Text="Cards are stretched link containers by default, so the entire card will be a link.">
+    <LinkSectionTemplate>
+        <Anchor IsStretched="true" Url="./" OpenInNewTab="true">Click me!</Anchor>
+    </LinkSectionTemplate>
+</Card>
+
+```
+
+### Using Images
+The sample code below shows you how you can add images to your cards.
+
+``` HTML
+@code {
+    string imageUrl = "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=640";
+}
+
+<Card Title="Card with Image" Text="This card shows how to use images with cards." ImageUrl="@imageUrl" />
+
+<Card Title="Card with Image" Text="This card shows how to set the image at the bottom of the card." ImageUrl="@imageUrl" ImagePosition="CardImagePosition.Bottom" />
+
+<Card TextColor="NamedColor.White" BackgroundColor="NamedColor.Dark" Title="Image Overlay" Text="This card demonstrates how to use overlays on an image." ImageUrl="@imageUrl" ImagePosition="CardImagePosition.Overlay"></Card>
+
+```
+
+### Customizing with Templates
+Shows you how to use the various template parameters for more advanced customization of cards.
+
+``` HTML
+<Card Header="Another Card" Text="Here is a card with custom content with the help of template parameters.">
+    <HeaderTemplate>
+        <CardHeader>
+            <Heading TextColor="NamedColor.Success" Level="HeadingLevel.H1">@context</Heading>
+        </CardHeader>
+    </HeaderTemplate>
+     <TitleTemplate>
+        <Heading Level="HeadingLevel.H3" class="card-title" TextColor="NamedColor.Primary"><b>Custom Titles</b></Heading>
+    </TitleTemplate>
+    <SubtitleTemplate>
+        <Heading Level="HeadingLevel.H4" class="card-subtitle" TextColor="NamedColor.Secondary"><em>Custom subtitle</em></Heading>
+    </SubtitleTemplate>
+</Card>
+
+<Card Header="Custom Body">
+    <Blockquote>
+        <p>People often say that motivation doesn't last. Well, neither does bathing &mdash; that's why we recommend it daily.</p>
+        <footer class="blockquote-footer">Zig Ziglar</footer>
+    </Blockquote>
+</Card>
+
+```
+
+### Text Alignment
+The text in the cards can be aligned.
+
+``` HTML
+<Card TextAlignment="TextAlignment.Left" Title="Text Alignment, Left" Text="This card demonstrates how to align text to the left." />
+
+<Card TextAlignment="TextAlignment.Center" Title="Text Alignment, Center" Text="This card demonstrates how to center align text." />
+
+<Card TextAlignment="TextAlignment.Right" Title="Text Alignment, Right" Text="This card demonstrates how to align text to the right." />
+
+```
+
+### Colouring
+Cards can be coloured too.
+
+``` HTML
+<Card BackgroundColor="NamedColor.Primary" TextColor="NamedColor.White" Title="Primary background" />
+
+<Card BorderColor="NamedColor.Danger" Title="Danger border" />
+
+```
+
+### Card Groups
+Card groups are useful if you want to make the cards align better. For instance, the header and footer of the cards in a group will align automatically.
+
+``` HTML
+<CardGroup>
+    <Card Title="Card title #1" Text="Short text."></Card>
+    <Card Title="Card title #2" Text="A bit longer text, just to fill up the space more than in the previous card. This is to demonstrate how cards align in a group." Footer="Footer #2"></Card>
+    <Card Title="Card title #3" Footer="Footer #3"></Card>
+</CardGroup>
+
+```
+
+### Card Decks
+Card decks make cards align just as in groups, but they are not attached to oneanother.
+
+``` HTML
+<CardGroup Type="CardGroupType.Deck">
+    <!-- Put your cards here. -->
+</CardGroup>
+
+```
+
+### Card Columns
+Cards can be arranged in columns too. Cards in columns are ordered from top to bottom and left to right. The default column count is 3, but you can change the number by customizing the Bootstrap CSS. Consult the [documentation for details](https://getbootstrap.com/docs/4.4/components/card/#card-columns).
+
+``` HTML
+<CardGroup Type="CardGroupType.Columns">
+    <!-- Put your cards here. -->
+</CardGroup>
+
+```
+
 Related Components
 ------------------
 The following components are typically used with a `Card`.
@@ -40,3 +168,4 @@ The following components are typically used with a `Card`.
 - [CardSubtitle](CardSubtitle)
 - [CardText](CardText)
 - [CardTitle](CardTitle)
+
