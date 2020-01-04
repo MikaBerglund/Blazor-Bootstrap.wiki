@@ -3,9 +3,9 @@ Contents
 
 - [Home](Home)
 - [Design Principles](Design-Principles)
+- [Getting Started](Getting-Started)
 - Components
   - [Alert](Alert)
-  - [AlertLink](AlertLink)
   - [Anchor](Anchor)
   - [Badge](Badge)
   - [Blockquote](Blockquote)

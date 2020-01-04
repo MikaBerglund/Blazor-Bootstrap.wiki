@@ -3,12 +3,9 @@ Navbar Component
 
 The [Navbar component](https://getbootstrap.com/docs/4.4/components/navbar/) is used to produce a responsive navigation header with built-in support for collapsing.
 
-Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Navbar
-
 
 Parameters
 ----------
-
 |Name|Type|Description|
 |----|----|-----------|
 |BrandText|string|The text to use as the Brand text on the Navbar. The brand is the top-left element on the Navbar, which typically displays the name of the site or application.|
@@ -23,7 +20,6 @@ Parameters
 
 Examples
 --------
-
 The following example shows the basic constructs of a `Navbar` component.
 
 ``` HTML

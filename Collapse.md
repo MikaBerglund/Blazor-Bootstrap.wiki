@@ -6,7 +6,6 @@ The [`Collapse`](https://getbootstrap.com/docs/4.4/components/collapse/) compone
 
 Methods
 -------
-
 |Name|Desription|
 |----|----------|
 |HideAsync|Hides the contents of the `Collapse`.|
@@ -19,7 +18,6 @@ Methods
 
 Event Callbacks
 ---------------
-
 |Name|Desription|
 |----|----------|
 |OnShow|Called when the `Collapse` is starting to show.|
@@ -30,6 +28,7 @@ Event Callbacks
 
 Examples
 --------
+Using the Collapse component is demonstrated by the sample code below.
 
 ### Controlling Visibility
 This sample shows you how you interact with the `Collapse` component from your code.

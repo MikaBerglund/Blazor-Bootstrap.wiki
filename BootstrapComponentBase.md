@@ -3,8 +3,6 @@ BootstrapComponentBase Class
 
 The `BootstrapComponentBase` class is the base class for all Bootstrap components in **Blazor Bootstrap**.
 
-Inheritance: [ComponentBase](https://docs.microsoft.com/en-gb/dotnet/api/microsoft.aspnetcore.components.componentbase) -> BootstrapComponentBase
-
 
 Parameters
 ----------

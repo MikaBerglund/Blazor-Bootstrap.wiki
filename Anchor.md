@@ -3,12 +3,9 @@ Anchor Component
 
 The `Anchor` component is used to create a link.
 
-Inheritance [`BootstrapComponentBase`](BootstrapComponentBase) -> Anchor
-
 
 Parameters
 ----------
-
 |Name|Type|Description|
 |----|----|-----------|
 |Description|string|The description of the anchor. This is normally used as the tooltip text when hovering over the anchor.|
@@ -23,9 +20,8 @@ Parameters
 |Link|[ILInk](ILink)||
 
 
-Events
-------
-
+Events Callbacks
+----------------
 |Name|Description|
 |----|-----------|
 |Clicked|Fires when the link is clicked.|
@@ -33,18 +29,15 @@ Events
 
 Examples
 --------
-
 Below are some examples on how to use the `Anchor` component.
 
 ### Basic Usage
-
 ``` HTML
 <Anchor Url="page1">Page #1</Anchor>
 
 ```
 
 ### Anchor Link
-
 The following shows how to use the Anchor component to jump from one place to another on the same page.
 
 ``` HTML
@@ -63,7 +56,6 @@ The following shows how to use the Anchor component to jump from one place to an
 
 
 ### Stretched Link
-
 This sample shows you how to use the stretched link feature within an [`Paragraph`](Paragraph) component.
 
 ``` HTML

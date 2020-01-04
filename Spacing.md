@@ -20,7 +20,6 @@ This enumeration is used in the `Margin`, `MarginTop`, `MarginRight`, `MarginBot
 
 Examples
 --------
-
 Use the `MarginX` property to center align an element.
 
 ``` HTML

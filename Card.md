@@ -3,12 +3,9 @@ Card Component
 
 The [Card component](https://getbootstrap.com/docs/4.4/components/card/) is a flexible container with lots of variants.
 
-Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Card
-
 
 Parameters
 ----------
-
 |Name|Type|Description|
 |---|---|---|
 |BodyTemplate|RenderFragment|Allows you to customize the body of the Card. The body contains the `Title`, `Subtitle`, `Text` and `Links`.|
@@ -30,9 +27,8 @@ Parameters
 |TitleTemplate|RenderFragment&lt;string&gt;|Allows you to customize how the title is rendered. The context for the template is a string containing the title specified in `Title`. Consider also using the [CardTitle](CardTitle) component.|
 
 
-Child Components
-----------------
-
+Related Components
+------------------
 The following components are typically used with a `Card`.
 
 - [CardBody](CardBody)

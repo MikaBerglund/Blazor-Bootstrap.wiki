@@ -6,5 +6,4 @@ The DropdownMenu component is uses as child component in a [`Dropdown`](Dropdown
 
 Usage
 -----
-
 See [`Dropdown`](Dropdown) for details on how to use this component.

@@ -6,7 +6,6 @@ The [`Toast`](https://getbootstrap.com/docs/4.4/components/toasts/) component is
 
 Properties
 ----------
-
 |Name|Type|Description|
 |----|----|-----------|
 |AutoHide|bool|Specifies whether to automatically hide the toast. Set the `Delay` property to control how long the toast will be shown before automatically hidden.|
@@ -20,7 +19,6 @@ Properties
 
 Events
 ------
-
 |Name|Description|
 |----|-----------|
 |OnShow|Called when the toast is being shown, but not fully shown yet.|
@@ -31,7 +29,6 @@ Events
 
 Examples
 --------
-
 Below are some examples on how to use the `Toast` component.
 
 ### Auto-Hide

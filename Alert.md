@@ -3,8 +3,6 @@ Alert Component
 
 The [Alert component](https://getbootstrap.com/docs/4.4/components/alerts/) is used to provide feedback messages, typically in response to user actions.
 
-Inheritiance [ColoredBootstrapComponentBase](ColoredBootstrapComponentBase) -> Alert
-
 
 Parameters
 ----------
@@ -20,19 +18,23 @@ The `Alert` component exposes the following public parameters.
 
 Methods
 -------
-
 |Method|Description|
 |---|---|
 |`DismissAsync()`|Dismisses the `Alert` component. Requires that the `IsDismissible` property is set to `true`. If not, the method will throw an `InvalidOperationException` exception.|
 
 
-Events
-------
-
+Events Callbacks
+----------------
 |Name|Description|
 |----|-----------|
 |OnDismiss|Fired when the dismissal of the `Alert` has started, but not yet fully completed.|
 |OnDismissed|Fired when the `Alert` has been dismissed. The argument delivered with the event is the reference to the alert that was dismissed.|
+
+
+Related Components
+------------------
+
+If you want to create links in your alerts, please consider using the [`AlertLink`](AlertLink) component, which is properly styled for alerts.
 
 
 Examples

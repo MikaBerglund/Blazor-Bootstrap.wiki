@@ -6,5 +6,4 @@ The `DropdownToggleLink` component is used in [`Dropdown`](Dropdown) menus to to
 
 Usage
 -----
-
 See [`Dropdown`](Dropdown) for details on how to use this component.

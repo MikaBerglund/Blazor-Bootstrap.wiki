@@ -5,12 +5,9 @@ The [Button component](https://getbootstrap.com/docs/4.4/components/buttons/) in
 
 See also [`ButtonGroup`](ButtonGroup) and [`ButtonToolbar`](ButtonToolbar) for variations on grouping `Button` components.
 
-Inheritiance [ColoredBootstrapComponentBase](ColoredBootstrapComponentBase) -> Button
-
 
 Parameters
 ----------
-
 |Name|Type|Description|
 |----|----|-----------|
 |IsActive|bool|Specifies if the button is active. An active button is visually slightly different from in inactive button. An inactive button must *not* be confused with a disabled button.|
@@ -23,15 +20,20 @@ Parameters
 
 Events
 ------
-
 |Name|Description|
 |----|-----------|
 |Clicked|Fires when the button is clicked.|
 
 
+Related Components
+------------------
+The following components are typically used toghether with the `Button` component.
+- [`ButtonGroup`](ButtonGroup)
+- [`ButtonToolbar`](ButtonToolbar)
+
+
 Examples
 --------
-
 ### Basic Usage
 Basic usage examples of different kinds of buttons.
 

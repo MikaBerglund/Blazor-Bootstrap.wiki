@@ -3,18 +3,9 @@ Heading Component
 
 The [`Heading`](https://getbootstrap.com/docs/4.4/content/typography/#headings) component shows different levels of headings.
 
-Inheritiance [BootstrapComponentBase](BootstrapComponentBase) -> Heading
-
-
-Live Demo
----------
-
-See the `Heading` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/modals
-
 
 Parameters
 ----------
-
 |Name|Type|Description|
 |----|----|-----------|
 |Display|[HeadingDisplay](HeadingDisplay)?|Use this property to specify a different display size for your heading to better visually fit into the overall look and feel.|
@@ -24,7 +15,6 @@ Parameters
 
 Examples
 --------
-
 A simple heading.
 
 ``` HTML

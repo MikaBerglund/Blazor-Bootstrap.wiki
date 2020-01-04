@@ -4,15 +4,8 @@ Modal Component
 The [`Modal`](https://getbootstrap.com/docs/4.4/components/modal/) component enables you to add dialogs to your site or application for lightboxes, user notification, or virtually any kind of custom content that you want to have the user focus on.
 
 
-Live Demo
----------
-
-See the `Modal` component in action at https://blazorbootstrapdemo.z16.web.core.windows.net/modals
-
-
 Parameters
 ----------
-
 |Name|Type|Description|
 |----|----|-----------|
 |Body|string|The body text to show in the body area of the dialog.|
@@ -24,7 +17,6 @@ Parameters
 
 Examples
 --------
-
 This section shows different ways how to use the `Modal` component.
 
 ### Simple Modal
