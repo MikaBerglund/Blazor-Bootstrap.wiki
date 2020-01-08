@@ -5,6 +5,7 @@ Blazor Bootstrap Design Principles
 - write less markup
 - have less to remember
 - can rely on intellisense and auto-complete
+- write no JavaScript (unless you want to)
 
 Write Less Markup
 -----------------
