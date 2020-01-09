@@ -11,6 +11,13 @@ Parameters
 |Type|[ContainerType](ContainerType)|The type of container.|
 
 
+Related Components
+------------------
+The following components are typically used with the `Container` component.
+- [Row](Row)
+- [Col](Col)
+
+
 Examples
 --------
 Code samples for different kinds of containers in Bootstrap. See [ContainerType](ContainerType) for details on different types.
