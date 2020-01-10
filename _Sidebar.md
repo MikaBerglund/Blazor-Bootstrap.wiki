@@ -33,7 +33,14 @@ Contents
   - [Spinner](Spinner)
   - [Toast](Toast)
 - Layout Components
+  - [Col](Col)
   - [Container](Container)
+  - [Row](Row)
+- Generic Elements
+  - [Blockquote](Blockquote)
+  - [Div](Div)
+  - [Paragraph](Paragraph)
+  - [Span](Span)
 - Layout Utilities
   - [Spacing](Spacing)
   - [Shadows](Shadows)
